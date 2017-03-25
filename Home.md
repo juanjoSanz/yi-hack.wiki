@@ -41,6 +41,15 @@ https://matt.ucc.asn.au/dropbear/dropbear.html
 4. Security
 5. Easy automation, sh/scp commands can be called remotely in a secure and easy way
 
+### Compile dropbear for armv5
+
+    (test 1) ./configure --host=arm-linux-gnueabi --prefix=/ --disable-zlib CC=arm-linux-gnueabi-gcc LD=arm-linux-gnueabi-ld
+
+    (test 2) ./configure --host=armv5tejl-linux-gnueabi --prefix=/ --disable-zlib CC=armv5tejl-linux-gnueabi-gcc LD=armv5tejl-linux-gnueabi-ld
+
+
+    make
+
 ## Busybox
 
 current version ( Hi Linux ) armv5 arch
