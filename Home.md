@@ -5,6 +5,7 @@
 
     # uname -a
     Linux (none) 3.0.8 #1 Wed Apr 30 16:56:49 CST 2014 armv5tejl GNU/Linux
+    
     # cat /proc/cpuinfo 
     Processor       : ARM926EJ-S rev 5 (v5l)
     BogoMIPS        : 218.72
