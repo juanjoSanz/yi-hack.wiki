@@ -2,6 +2,7 @@
 # Possible changes:
  
 ## sshd server 
+To be able to send commands easily, it would be nice to have an sshd server instead of unsecure telnetd (other option would be using expect language)
 Dropbear ssh 
 https://matt.ucc.asn.au/dropbear/dropbear.html
 
