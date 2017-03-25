@@ -9,8 +9,9 @@ https://matt.ucc.asn.au/dropbear/dropbear.html
 ### Advantages of using sshd
 1. Replacement for telnet 
 2. Replacement for ftp  
-3. Security
-4. Easy automation, sh/scp commands can be called remotely in a secure and easy way
+3. scp mount?
+4. Security
+5. Easy automation, sh/scp commands can be called remotely in a secure and easy way
 
 ## Busybox
 
