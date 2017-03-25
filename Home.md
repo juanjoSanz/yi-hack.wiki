@@ -1,0 +1,28 @@
+
+# Possible changes:
+ 
+## sshd server 
+Dropbear ssh 
+https://matt.ucc.asn.au/dropbear/dropbear.html
+
+## Busybox
+
+current version ( Hi Linux ) armv5 arch
+
+    # uname -a
+    Linux (none) 3.0.8 #1 Wed Apr 30 16:56:49 CST 2014 armv5tejl GNU/Linux
+    # /bin/busybox | head -1
+    BusyBox v1.16.1 (2012-10-22 16:45:54 CST) multi-call binary.
+
+test -- binary https://busybox.net/downloads/binaries/
+
+    # ./busybox-armv5l  | head -1
+    BusyBox v1.26.2 (2017-01-10 16:10:07 GMT) multi-call binary.
+    # ./busybox-armv5l ls
+    Segmentation fault
+    # ./busybox-armv5l ls -l
+    Segmentation fault
+    # ./busybox-armv5l echo 
+    Segmentation fault
+
+Segmentation fault --- why? (to-do)
