@@ -1,6 +1,27 @@
 
 # Possible changes: (evaluation / PoC needed)
- 
+
+## Compile binaries for Yi Camera
+
+    # uname -a
+    Linux (none) 3.0.8 #1 Wed Apr 30 16:56:49 CST 2014 armv5tejl GNU/Linux
+    # cat /proc/cpuinfo 
+    Processor       : ARM926EJ-S rev 5 (v5l)
+    BogoMIPS        : 218.72
+    Features        : swp half thumb fastmult edsp java 
+    CPU implementer : 0x41
+    CPU architecture: 5TEJ
+    CPU variant     : 0x0
+    CPU part        : 0x926
+    CPU revision    : 5
+    Hardware        : hi3518
+    Revision        : 0000
+    Serial          : 0000000000000000
+
+How to compile binaries?
+    -march=armv5   ?
+    static build   ?
+
 ## Home Assistant Integration
 ideas?
 
