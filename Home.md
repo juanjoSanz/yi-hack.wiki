@@ -2,8 +2,8 @@
 # Possible changes:
  
 ## sshd server 
-To be able to send commands easily, it would be nice to have an sshd server instead of unsecure telnetd (other option would be using expect language)
-Dropbear ssh 
+To be able to send commands easily, it would be nice to have sshd server instead of unsecure telnetd (other option would be using expect language)
+Dropbear ssh may be light enough to run on yi cameras
 https://matt.ucc.asn.au/dropbear/dropbear.html
 
 ## Busybox
