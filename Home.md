@@ -6,6 +6,12 @@ To be able to send commands easily, it would be nice to have sshd server instead
 Dropbear ssh may be light enough to run on yi cameras
 https://matt.ucc.asn.au/dropbear/dropbear.html
 
+### Advantages of using sshd
+1. Replacement for telnet 
+2. Replacement for ftp  
+3. Security
+4. Easy automation, sh/scp commands can be called remotely in a secure and easy way
+
 ## Busybox
 
 current version ( Hi Linux ) armv5 arch
