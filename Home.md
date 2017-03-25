@@ -20,8 +20,11 @@
     Serial          : 0000000000000000
 
 How to compile binaries?
+
     -march=armv5   ?
     static build   ?
+
+http://stackoverflow.com/questions/18548230/cross-compiling-for-arm-armv5tejl
 
 ## Home Assistant Integration
 ideas?
