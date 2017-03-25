@@ -1,6 +1,9 @@
 
-# Possible changes:
+# Possible changes: (evaluation / PoC needed)
  
+## Home Assistant Integration
+ideas?
+
 ## sshd server 
 To be able to send commands easily, it would be nice to have sshd server instead of unsecure telnetd (other option would be using expect language)
 Dropbear ssh may be light enough to run on yi cameras
