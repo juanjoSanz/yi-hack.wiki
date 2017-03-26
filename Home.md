@@ -9,19 +9,17 @@ https://github.com/fritz-smh/yi-hack/issues/122
 
 https://www.yitechnology.com/firmware/index/class/home
 
-Status: test phase
-
-Next Step: upload changes to github 
+* Status: test phase
+* **rtsp** binary not working !!!
+* Next Step: upload changes to github 
 
 
 ### Xiaomi - Cloud enable/disable 
 https://github.com/death2all110/yi-hack/commit/89549759e5fb4167c95efd96d45ee66ddb1033cf
 
 
-Status: test phase
-
-Next Step: upload changes to github 
-
+* Status: test phase
+* Next Step: upload changes to github 
 
 
 ### HTTP Control interface
@@ -36,11 +34,12 @@ Set watch time zone
 Backup the camera
 
 
-Status: test phase
+* Status: test phase 
+* **all messages are in russian**
+* Next Step: upload changes to github 
 
-Next Step: upload changes to github 
-
-
+-> check instead : https://github.com/4clouds/yi-stream
+**notice** this last scriot removes xiaomi binaries to release space ,,,, comment or remove that code to allow a fall back.
 
 ## crontab configuration in equip_test.sh
 
