@@ -3,8 +3,20 @@
 
 ## Integration of changes from other developers
 
+### Upgrading
+
+https://github.com/fritz-smh/yi-hack/issues/122
+
+https://www.yitechnology.com/firmware/index/class/home
+
+Status: test phase
+Next Step: upload changes to github 
+
 ### Xiaomi - Cloud enable/disable 
 https://github.com/death2all110/yi-hack/commit/89549759e5fb4167c95efd96d45ee66ddb1033cf
+
+Status: test phase
+Next Step: upload changes to github 
 
 ### HTTP Control interface
 
