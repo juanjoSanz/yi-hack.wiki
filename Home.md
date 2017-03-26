@@ -10,22 +10,36 @@ https://github.com/fritz-smh/yi-hack/issues/122
 https://www.yitechnology.com/firmware/index/class/home
 
 Status: test phase
+
 Next Step: upload changes to github 
+
 
 ### Xiaomi - Cloud enable/disable 
 https://github.com/death2all110/yi-hack/commit/89549759e5fb4167c95efd96d45ee66ddb1033cf
 
+
 Status: test phase
+
 Next Step: upload changes to github 
+
+
 
 ### HTTP Control interface
 
 https://github.com/SnakeSel/YiHome_camera_http/tree/master/test
 
+http interface port 90
+
 View camera entries
 Enable / disable some services (FTP, Telnet, RTSP)
 Set watch time zone
 Backup the camera
+
+
+Status: test phase
+
+Next Step: upload changes to github 
+
 
 
 ## crontab configuration in equip_test.sh
