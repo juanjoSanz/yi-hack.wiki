@@ -1,6 +1,9 @@
 
 # Possible changes: (evaluation / PoC needed)
 
+## crontab configuration in equip_test.sh
+
+
 ## Compile binaries for Yi Camera
 
     # uname -a
