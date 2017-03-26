@@ -1,6 +1,18 @@
 
 # Possible changes: (evaluation / PoC needed)
 
+## Integration of changes from other developers
+
+### HTTP Control interface
+
+https://github.com/SnakeSel/YiHome_camera_http/tree/master/test
+
+View camera entries
+Enable / disable some services (FTP, Telnet, RTSP)
+Set watch time zone
+Backup the camera
+
+
 ## crontab configuration in equip_test.sh
 
 
