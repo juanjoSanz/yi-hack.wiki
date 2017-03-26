@@ -15,6 +15,7 @@ Backup the camera
 
 ## crontab configuration in equip_test.sh
 
+???
 
 ## Compile binaries for Yi Camera
 
