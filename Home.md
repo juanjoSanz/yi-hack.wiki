@@ -41,6 +41,46 @@ How to compile binaries?
 
 http://stackoverflow.com/questions/18548230/cross-compiling-for-arm-armv5tejl
 
+http://nemon.org/ipcam-ipr1631x/#SDK
+
+    How to build new packages/tools:
+    
+    Make sure that your system uses the /bin/bash as default shell – otherwise the install scripts will not work.
+    
+    Download SDK (see bellow)
+    Extract SDK: tar xzf Hi3518_SDK_V1.0.7.0.tgz
+    Unpack SDK: cd Hi3518_SDK_V1.0.7.0 && ./sdk.unpack
+    Install Toolchain: cd osdrv/toolchain/arm-hisiv100nptl-linux && chmod +x cross.install && ./cross.install
+    Add Toolchain to PATH: echo "export PATH=/opt/hisi-linux-nptl/arm-hisiv100-linux/target/bin:\$PATH" >> ~/.bashrc
+    Reload .bashrc: source ~/.bashrc
+    Test for working cross compiler: cd ../../../mpp2/sample/ && make
+    
+    Download:
+    
+    SDK (V1.0.7.0)
+    Hi3518_SDK_V1.0.7.0.tgz (631 MBytes)
+
+    Hi3518_SDK_V1.x.x.x directory structure is as follows:
+    |-- sdk.cleanup    # SDK cleanup script
+    |-- sdk.unpack     # SDK expand the script
+    |-- osdrv          # store the operating system and associated drive directory
+    |   |-- busybox/busybox-1.16.1.tgz # busybox source tarball
+    |   |-- kernel/linux-3.0.y.tgz     # linux kernel source code
+    |   |-- uboot/u-boot-2010.06.tgz   # uboot source code
+    |   |-- toolchain/arm-*            # cross tool chain store directory
+    |   |-- tools/*                    # tools (source), such as mkfs.cramfs
+    |   `-- rootfs_scripts/rootfs.tgz  # root file system
+    |-- package        # store directory SDK various compression packages
+    |-- scripts        # store shell scripts directory
+    |-- mpp/mpp2       # stored media processing platform directory
+        |-- component  # component source code
+        |-- extdrv     # board-level peripheral driver source code
+        |-- include    # external header files
+        |-- ko         # kernel module
+        |-- lib        # release version of the library and audio library
+        |-- sample     # sample source code
+        `-- tools      # media processing tools
+
 ## Home Assistant Integration
 ideas?
 
