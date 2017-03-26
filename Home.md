@@ -3,6 +3,9 @@
 
 ## Integration of changes from other developers
 
+### Xiaomi - Cloud enable/disable 
+https://github.com/death2all110/yi-hack/commit/89549759e5fb4167c95efd96d45ee66ddb1033cf
+
 ### HTTP Control interface
 
 https://github.com/SnakeSel/YiHome_camera_http/tree/master/test
