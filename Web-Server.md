@@ -16,3 +16,6 @@ https://www.lighttpd.net
 * link to last motion video
 * video folder 
 * cgi or rest api to enable/disable features
+
+
+http://yaikhom.com/2014/12/18/handling-requests-c-fast-cgi-and-lighttpd.html
