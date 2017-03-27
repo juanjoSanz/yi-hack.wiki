@@ -45,6 +45,10 @@ Backup the camera
 
 ???
 
+## home image / modify 
+Unpacking Xiaoyi Firmware Images
+http://irq5.io/2015/10/30/unpacking-xiaoyi-firmware-images/
+
 ## Compile binaries for Yi Camera
 
     # uname -a
